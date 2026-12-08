@@ -1,0 +1,31 @@
+{
+  "project": "December talking cars (regular)",
+  "car": "01-Celta",
+  "clip": 1,
+  "input": {
+    "start_image": "01-Celta.jpg",
+    "speech_audio": "clipe1.mp3",
+    "use_audio_as_ready_made_speech": true
+  },
+  "output": {
+    "format": "9:16 vertical",
+    "duration_seconds": 7.3,
+    "attempts": 1
+  },
+  "who_speaks": "ONLY the car. The man is silent: lips pressed together from first to last frame.",
+  "car_speech_pt_br": "Descendo a serra eu dei problema... Estamos aqui parado e você já vendo a conta de guincho, prejuízo em...",
+  "prompt": "Realistic phone-camera video, vertical. A silver Chevrolet Celta is parked on the gravel shoulder of a winding mountain road in Brazil, green hills behind it, steam rising from under the hood. The CAR is the one speaking, talking to the camera. Its two big brown eyes on the windshield stay fixed on the camera lens with a worried, sad look, only blinking slowly. Its mouth is the front bumper grille opening, a wide downturned frown carved into the bumper; the mouth opens and closes in sync with the voice audio, forming the words, the corners drooping on the last words. On the final word the mouth stays open and holds that open, sad shape until the very last frame, it does not close and does not smile. The eyes stay only on the windshield and the mouth stays only on the front bumper, nothing else on the car has a face. The car body, wheels and grille do not change shape; only a tiny bounce of the suspension with each stressed word. The man on the right is silent: his lips stay pressed together for the whole clip, from the first frame to the last. He keeps leaning on the car, holding his head with one hand and holding the phone to his ear, barely moving. Steam keeps drifting from the hood. Camera: nearly static, very slow push-in, slight natural handheld shake, like a real phone recording. Natural daylight, overcast sky, no color change. AMBIENT SOUND (background only, always quieter than the car's voice): the real sound of a quiet mountain road in Brazil. Soft steady wind, distant birds, the faint hiss of steam escaping from the overheated engine under the hood, the occasional far-away passing car, small gravel crunching under the man's shoes when he shifts his weight. No music. No second voice. The man makes no sound at all. The car's voice stays clear and in front, the ambient sound sits behind it like it was recorded on a phone.",
+  "negative_prompt": "man speaking, man's lips moving, extra eyes, face on the hood, mouth on the windshield, drawn or painted face on the body, cartoon style, 3D render, CGI look, changing car model, different car, text, subtitles, watermark, timestamp, logo change, fast camera, zoom jump, flicker, morphing wheels, extra people, melting bodywork",
+  "car_rules": {
+    "eyes": "only on the windshield",
+    "mouth": "only on the front bumper (lower grille), built-in like a carved face, not drawn on",
+    "end_of_speech": "ends on 'prejuízo em...' on purpose: the mouth stays open on the 'em...' and holds open and sad until the very last frame, never closes, no smile"
+  },
+  "notes": {
+    "audio": "clipe1.mp3 has 0.8 s of silence after 'em...' only so the speech is not cut mid-syllable; during that silence the mouth stays open (see prompt). Original kept as clipe1-original.mp3.",
+    "speech_sync": "Reference the audio only; do not put the spoken sentence inside the prompt (the model may write the words on screen).",
+    "ambient_test": "Test: does the model add ambient sound from the prompt while keeping clipe1.mp3 as the car's voice? If it ignores the ambient or alters the voice, plan B is mixing ambient in post. Do not change the voice."
+  },
+  "clip_variant": "1 - with generated ambient sound (test)",
+  "ambient_sound": "AMBIENT SOUND (background only, always quieter than the car's voice): the real sound of a quiet mountain road in Brazil. Soft steady wind, distant birds, the faint hiss of steam escaping from the overheated engine under the hood, the occasional far-away passing car, small gravel crunching under the man's shoes when he shifts his weight. No music. No second voice. The man makes no sound at all. The car's voice stays clear and in front, the ambient sound sits behind it like it was recorded on a phone."
+}
